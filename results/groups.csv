@@ -1,0 +1,6 @@
+group,cumulative_pct,annual_mean_pct,volatility_pct,sharpe
+Aviation,-41.3141,-3.2295,38.4258,-0.1036
+Finance,-29.7534,-2.2001,31.1247,-0.0948
+Healthcare,41.9427,8.783,18.8119,0.427
+Technology,254.5183,28.2597,24.1174,1.1407
+S&P500,75.1535,13.0698,19.169,0.6427

@@ -45,3 +45,9 @@ Alternatively, use `python -m jupyter lab stock_analysis.ipynb`. Both versions r
 - Cumulative return compares the last and first prices. Annualized arithmetic mean uses 252 trading days. Volatility uses daily sample standard deviation multiplied by the square root of 252.
 - Sharpe ratios use the original project's assumed annual risk-free rate of 0.75%. The analysis uses prices as supplied. Dividend and corporate-action adjustments are undocumented.
 - This portfolio edition adds equal-starting-weight group comparisons and changes the original price-level correlation analysis to daily returns. Historical tickers follow the CSV. The study excludes forecasts and client recommendations.
+
+**CHARTS**
+<img width="1350" height="1200" alt="correlation" src="https://github.com/user-attachments/assets/2a8458a1-8d46-4f47-aef8-fd069db9d309" />
+
+<img width="1500" height="750" alt="performance" src="https://github.com/user-attachments/assets/31ed288f-7f5b-4737-a418-1f40d73b99e4" />
+

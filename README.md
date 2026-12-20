@@ -2,6 +2,14 @@
 
 **Mohini Patil** · Python · pandas · Matplotlib · September 30, 2015 to September 30, 2020
 
+## Related Project
+
+This exploratory analysis served as the foundation for a subsequent
+deep learning project that investigates stock price prediction using
+historical market data and feedforward neural networks.
+
+https://github.com/mohini5782/Stock-Price-Prediction-PyTorch
+
 How many of 24 stocks beat the S&P 500 over five years? **Six** exceeded the benchmark's 75.15% cumulative price gain. Amazon led the sample at 515.12%, followed by Microsoft at 375.21% and Apple at 319.98%.
 
 [Executed notebook](stock_analysis.ipynb) · [Stock metrics](results/stocks.csv) · [Group metrics](results/groups.csv) · [Source data](data/Stock.csv)
